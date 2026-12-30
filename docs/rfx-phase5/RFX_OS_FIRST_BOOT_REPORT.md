@@ -4,7 +4,7 @@
 
 **PARTIALLY COMPLETE.** The generated AMD64 images booted in QEMU and reached graphical user interfaces. The ISO reached the LiberNT desktop, and the disk image reached LiberNT Setup. Keyboard input, DHCP networking, graphics initialization, and VM snapshot rollback were verified. Mouse input and a complete installed-system boot were not verified.
 
-Note: This report documents an isolated sandbox run. Absolute `/workspace/...` paths and evidence filenames refer to that sandbox and are not included in this repository.
+Note: This report documents an isolated sandbox run. Absolute `/workspace/...` paths refer to that sandbox and are not included in this repository. The desktop capture is included as `LiberNT-desktop-qemu.png`; the other evidence filenames remain sandbox-only.
 
 ## Test environment
 
@@ -30,6 +30,10 @@ The ISO was attached read-only as a CD with no virtual hard disk. The VM reached
 - Read Me
 
 The serial log showed DHCP activity, including a lease bound to `10.0.2.15`. DWM initialized with the Microsoft Basic Render Driver at 1280x800 and enabled composition.
+
+Repository capture:
+
+![LiberNT desktop running in QEMU](LiberNT-desktop-qemu.png)
 
 Keyboard verification was performed with Ctrl+Esc. The Start menu opened, and OCR read application entries and power options including Command Prompt, Device Manager, Task Manager, Lock, Restart, and Shut down.
 
